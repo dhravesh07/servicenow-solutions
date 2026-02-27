@@ -46,7 +46,7 @@ ga.getXMLAnswer(function(answer) {
 
 ## Installation
 
-1. Download [`RefFieldFetcher_v1.0.xml`](./RefFieldFetcher_v1.0.xml)
+1. Download [`RefFieldFetcher_v1.1.xml`](./RefFieldFetcher_v1.1.xml)
 2. In ServiceNow: **Retrieved Update Sets > Import Update Set from XML**
 3. Upload, **Preview**, then **Commit**
 4. Review the `ref_field_fetcher.allow_tables` property and add your tables

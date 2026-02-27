@@ -6,7 +6,7 @@ Open-source utilities and tools for the ServiceNow platform. Each solution is se
 
 | Solution | Description | Version |
 |----------|-------------|---------|
-| [RefFieldFetcher](./RefFieldFetcher/) | Generic async GlideAjax endpoint — one Script Include to replace all your synchronous reference lookups | v1.0 |
+| [RefFieldFetcher](./RefFieldFetcher/) | Generic async GlideAjax endpoint — one Script Include to replace all your synchronous reference lookups | v1.1 |
 
 ## Installation (General)
 
