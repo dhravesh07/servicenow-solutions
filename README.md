@@ -1,20 +1,27 @@
 # ServiceNow Solutions
 
-Open-source utilities and tools for the ServiceNow platform. Each solution is self-contained in its own folder with an Update Set XML for easy installation.
+Open-source utilities and tools for the ServiceNow platform. Each solution is self-contained in its own folder with documentation and source files.
 
 ## Solutions
 
-| Solution | Description | Version |
-|----------|-------------|---------|
-| [RefFieldFetcher](./RefFieldFetcher/) | Generic async GlideAjax endpoint — one Script Include to replace all your synchronous reference lookups | v1.1 |
+| Solution | Type | Description |
+|----------|------|-------------|
+| [RefFieldFetcher](./RefFieldFetcher/) | Script Include | Generic async GlideAjax endpoint — one Script Include to replace all your synchronous reference lookups |
+| [CategoryChoiceManager](./CategoryChoiceManager/) | Service Portal Widget | Bulk-create incident categories, subcategories, and close codes with live preview and progress tracking |
 
-## Installation (General)
+## Installation
 
-1. Download the Update Set XML from the solution folder
-2. In your ServiceNow instance, navigate to **Retrieved Update Sets > Import Update Set from XML**
-3. Upload the XML file
-4. **Preview** the Update Set to check for conflicts
-5. **Commit** the Update Set
+Each solution folder has its own README with specific installation steps. General approaches:
+
+**Update Set XML** (RefFieldFetcher):
+1. Download the XML from the solution folder
+2. Navigate to **Retrieved Update Sets > Import Update Set from XML**
+3. Upload, **Preview**, then **Commit**
+
+**Widget** (CategoryChoiceManager):
+1. Go to **Service Portal > Widgets > New**
+2. Copy each file into the corresponding widget field (server script, client controller, HTML, CSS)
+3. Add the widget to a portal page
 
 ## Contributing
 
